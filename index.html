@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Opsi Venue 500 Pax Theatre · Jakarta Barat & Pusat</title>
+<title>Opsi Venue 500 Pax Theatre · Jakarta Barat, Pusat & BSD</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@ main .wrap{padding:24px 20px 48px}
 .track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;display:block;scroll-snap-align:start}
 .nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--navy);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .nav.prev{left:10px}.nav.next{right:10px}
-.none[hidden]{display:none}
+.ph .none[hidden]{display:none!important}
 .cnt{position:absolute;bottom:10px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;border-radius:999px;padding:2px 10px}
 .ph .none{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mut);font-size:13px;padding:20px}
 .area{position:absolute;top:12px;left:12px;background:rgba(12,42,91,.88);color:#fff;font-size:12px;font-weight:600;border-radius:999px;padding:4px 12px}
@@ -61,12 +61,13 @@ footer ul{margin:8px 0 0 18px}
 <body>
 <header><div class="wrap">
   <h1>Opsi Venue 500 Pax · Theatre Seating</h1>
-  <p>Jakarta Barat & Jakarta Pusat · data dicek 8 Desember 2026</p>
+  <p>Jakarta Barat, Jakarta Pusat & BSD · data dicek 8–9 Desember 2026</p>
   <div class="stats">
-    <div class="stat"><b>12</b><span>venue</span></div>
+    <div class="stat"><b>17</b><span>venue</span></div>
     <div class="stat"><b>6</b><span>Jakarta Barat</span></div>
     <div class="stat"><b>6</b><span>Jakarta Pusat</span></div>
-    <div class="stat"><b>2</b><span>dengan harga resmi</span></div>
+    <div class="stat"><b>5</b><span>BSD & sekitarnya</span></div>
+    <div class="stat"><b>4</b><span>dengan harga resmi</span></div>
   </div>
 </div></header>
 
@@ -74,6 +75,7 @@ footer ul{margin:8px 0 0 18px}
   <button data-f="all" aria-pressed="true">Semua</button>
   <button data-f="Jakarta Barat" aria-pressed="false">Jakarta Barat</button>
   <button data-f="Jakarta Pusat" aria-pressed="false">Jakarta Pusat</button>
+  <button data-f="BSD &amp; sekitarnya" aria-pressed="false">BSD & sekitarnya</button>
   <span class="sp"></span>
   <select id="sort" aria-label="Urutkan">
     <option value="no">Urutan default</option>
@@ -174,6 +176,36 @@ const V=[
  price:null,note:"Sumber beda angka: situs resmi menulis maks. 500 kursi, Cvent menulis theatre 1.200. Perlu konfirmasi ke hotel. Foto 2 dari The Vendry, foto 3 dari Cvent (resolusi rendah).",
  imgs:["https://m.ahstatic.com/is/image/accorhotels/aja_p_6122-33?fmt=jpg&wid=1200&qlt=80","https://s3.us-east-1.amazonaws.com/uploads.thevendry.co/24989/1707825274937_Ballroom-1.jpg","https://images.cvent.com/CSN/74c3aa03-6610-401b-83e2-fc7611245d9f/images/a352e1d4fa39486584ae742e86fcab5e!_!21dcc4721fe55e670ec59286dd840ed3.jpg?d=1200&f=jpg"],src3:"https://thevendry.com/venue/215591/grand-mercure-jakarta-kemayoran-kemayoran-indonesia",src3Label:"Foto lain (The Vendry) ↗",
  src:"https://all.accor.com/hotel/9896/index.en.shtml"}
+,{no:13,area:"BSD & sekitarnya",name:"ICE BSD (Indonesia Convention Exhibition)",room:"Garuda Main Hall · lt. 1 · 918 m²",cap:552,capTxt:"theatre (spec sheet resmi)",
+ addr:"Jl. BSD Grand Boulevard Raya No. 1, BSD City, Tangerang, Banten",
+ contact:"+62 21 2971 4600 · salesteam@ice-indonesia.com",
+ price:null,note:"Bisa dibagi 2 (Main Hall 1 & 2, masing-masing theatre 276). Opsi lebih besar: Nusantara Hall 3, 1.188 m², theatre 846. Situs resmi tidak menyebut nama ruangan di foto; dicocokkan dari dinding kayu bermedali & karpet.",
+ imgs:["https://ice-indonesia.com/assets/uploads/banner_image-images-4-2.jpg","https://ice-indonesia.com/assets/uploads/banner_image-images-4-1.jpg","https://ice-indonesia.com/assets/uploads/banner_image-images-4-0.jpg"],
+ src:"https://ice-indonesia.com/en/venue/meeting_room",src2:null,src3:"https://ice-indonesia.com/en/venue/nusantara_hall",src3Label:"Nusantara Hall ↗"},
+{no:14,area:"BSD & sekitarnya",name:"Novotel Tangerang BSD City",room:"Grand Ballroom · 569 m² · plafon 7,19 m",cap:517,capTxt:"theatre (Accor resmi)",
+ addr:"Jl. BSD CBD 55 Lot I8, Pagedangan, Kab. Tangerang 15339",
+ contact:"+62 21 5089 1800 · HC250@accor.com",
+ price:null,note:"Ballroom gabungan dari 2 ruang meeting. Ada cahaya alami (daylight).",
+ imgs:["https://m.ahstatic.com/is/image/accorhotels/HCM_P_6660929?fmt=jpg&wid=1200&qlt=80","https://m.ahstatic.com/is/image/accorhotels/HCM_P_7060311?fmt=jpg&wid=1200&qlt=80","https://m.ahstatic.com/is/image/accorhotels/HCM_P_3978764?fmt=jpg&wid=1200&qlt=80"],
+ src:"https://events.accor.com/funnel/en/hotel/C250"},
+{no:15,area:"BSD & sekitarnya",name:"Hotel Tentrem Jakarta (Alam Sutera)",room:"Tentrem Ballroom · 1.014 m² · plafon 7 m",cap:800,capTxt:"theatre (situs resmi)",
+ addr:"Jl. Alam Sutera Boulevard No. 11, Pakulonan, Serpong Utara, Tangerang Selatan 15325",
+ contact:"+62 21 5087 2300 · jakarta.salescoordinator@hoteltentrem.com",
+ price:null,note:"Bisa dibagi 2: Ballroom 1 (520 m², theatre 400) & Ballroom 2 (480 m², theatre 350). Prefunction 324 m².",
+ imgs:["https://www.hoteltentrem.com/jakarta/wp-content/uploads/sites/3/2026/05/Ballroom-1000x600.jpg","https://www.hoteltentrem.com/jakarta/wp-content/uploads/sites/3/2025/02/Ballroom-RoundTable-1000x600.jpg","https://www.hoteltentrem.com/jakarta/wp-content/uploads/sites/3/2026/05/Tentrem-Ballroom-2-U-Shape--1000x600.jpg","https://www.hoteltentrem.com/jakarta/wp-content/uploads/sites/3/2026/05/Artwork-Ballroom-1000x600.jpg"],
+ src:"https://www.hoteltentrem.com/jakarta/meetings-events-ballroom/"},
+{no:16,area:"BSD & sekitarnya",name:"Atria Hotel Gading Serpong",room:"Grand Ballroom · 50 × 20 m · 1.000 m²",cap:750,capTxt:"theatre (750–900 di situs resmi)",
+ addr:"Jl. Boulevard Raya Gading Serpong Kav. 2, Gading Serpong, Tangerang 15810",
+ contact:"+62 21 2921 5999 · info@atriahotelserpong.com",
+ price:"Paket meeting mulai Rp 260.000 net/orang (brosur resmi, diunggah 2022, kemungkinan sudah berubah)",note:"Sumber resmi beda angka: halaman venue 750–900, brosur theatre 1.230, fact sheet s/d 1.500. Bisa dibagi 4 (masing-masing theatre 240). Perlu konfirmasi ke hotel.",
+ imgs:["https://backend.parador-hotels.com/wp-content/uploads/2022/05/Interior_Grand-Ballroom_10-2-1024x683.webp","https://backend.parador-hotels.com/wp-content/uploads/2022/05/Interior_Grand-Ballroom_4-1-1024x683.webp","https://backend.parador-hotels.com/wp-content/uploads/2022/05/Interior_Grand-Ballroom_5-1-1024x683.webp","https://backend.parador-hotels.com/wp-content/uploads/2022/05/Interior_Grand-Ballroom_6-1-1024x683.webp"],
+ src:"https://parador-hotels.com/en/atria-hotel-gading-serpong/meeting-events?filter=venue",src2:"https://backend.parador-hotels.com/wp-content/uploads/2022/06/Brochure_Atria_Hotel_Gading_Serpong-1.pdf"},
+{no:17,area:"BSD & sekitarnya",name:"Episode Gading Serpong",room:"Garuda Grand Ballroom · lt. 11 · ±672–721 m² · tanpa pilar",cap:500,capTxt:"theatre (pas di batas, situs resmi)",
+ addr:"Jl. Gading Serpong Boulevard Barat Blok S No. 6-7, Gading Serpong, Tangerang 15810",
+ contact:"+62 21 3952 1212 · info.egs@jhlcollections.com",
+ price:"Paket meeting mulai Rp 450.000 nett/orang (half day, promo terbatas)",note:"Cvent (pihak ketiga) menulis theatre 720. Foto 3 dari NOW! Jakarta (pihak ketiga, hitam-putih).",
+ imgs:["https://storage.googleapis.com/jhlc-static-assets-production/assets/EpisodeGadingSerpong/experience/conference/garudaBallroom.jpg","https://storage.googleapis.com/jhlc-static-assets-production/assets/EpisodeGadingSerpong/experience/wedding/garudaBallRoom.jpg","https://www.nowjakarta.co.id/wp-content/uploads/2024/04/EPISODECOLLABPROJECT2024%C2%A90120-min-1536x1024.jpg"],
+ src:"https://episodegadingserpong.jhlcollections.com/experience/conferences",src2:"https://episodegadingserpong.jhlcollections.com/offers/your-meeting-destination-in-gading-serpong",src3:"https://www.nowjakarta.co.id/?p=88525",src3Label:"Foto lain (NOW! Jakarta) ↗"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 let filt="all",sort="no";
