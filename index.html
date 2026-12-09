@@ -51,7 +51,9 @@ dt{color:var(--mut)}
 .price.ok{background:var(--okbg);color:var(--ok)}
 .price.ask{background:#f2f4f7;color:var(--mut)}
 .note{background:var(--warnbg);color:var(--warn);border-radius:10px;padding:8px 12px;font-size:12.5px}
-.links{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.maps{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border-radius:10px;padding:10px 12px}
+.maps:hover{opacity:.9}
+.links{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 .links a{color:var(--blue);font-weight:500;text-decoration:none}
 .links a:hover{text-decoration:underline}
 footer{color:var(--mut);font-size:13px;padding:0 20px 40px}
@@ -245,13 +247,13 @@ const V=[
  price:null,note:"Opsi premium (bintang 5), ballroom paling mewah di area ini. Jauh lebih besar dari 500 pax: tanyakan opsi ballroom disekat.",
  imgs:["https://storage.guirez.com/ic-jakartapondokindah/grand-ballroom-1.webp","https://hirespace.com/images/spaces/214010/2b5c9c2f-eac6-4a72-ac77-4fc99ea7a949.jpeg?q=75&w=1200","https://hirespace.com/images/spaces/214010/5a64b4e4-bfa9-4442-aeb5-c097fd3b844a.jpeg?q=60&w=640"],
  src:"https://www.jakartapondokindah.intercontinental.com/meeting-event",src3:"https://hirespace.com/Spaces/Jakarta/214010/InterContinental-Jakarta-Pondok-Indah/Grand-Ballroom/Events",src3Label:"Foto lain (Hire Space) ↗"},
-{no:24,area:"BSD & sekitarnya",name:"Sutera Hall · Mall @Alam Sutera",room:"Gedung serbaguna · Cisadane 1–4 digabung (736 m²)",cap:850,capTxt:"kursi, Cisadane digabung (blog resmi: 'hingga 850, bahkan 1.000 kursi') · Main Hall 2.100 theatre",
+{no:24,area:"BSD & sekitarnya",name:"Sutera Hall · Mall @Alam Sutera",maps:"Sutera Hall, Mall @Alam Sutera, Tangerang",room:"Gedung serbaguna · Cisadane 1–4 digabung (736 m²)",cap:850,capTxt:"kursi, Cisadane digabung (blog resmi: 'hingga 850, bahkan 1.000 kursi') · Main Hall 2.100 theatre",
  addr:"Mall @Alam Sutera, Jl. Jalur Sutera Barat No.16, Pinang, Kota Tangerang 15143",
  contact:"+62 818 181 670 · form suterahall.com/contact-us",
  price:"Belum ada harga resmi untuk Cisadane digabung 500 pax (harus minta penawaran). Paket resmi yang dipublikasikan: Orchid Rp 48 jt nett (2 ruang Cisadane, 100 pax, 8 jam, buffet, sound, LCD) · Main Hall 'We Love Monday' (khusus Senin) Rp 100 jt++ / 4 jam termasuk LED.",
  note:"Gedung baru, modern, menyatu dengan mal (parkir 2.000+ mobil). Untuk 500 orang pakai Cisadane digabung, plafon 3 m; Main Hall terlalu besar.",
  imgs:["https://suterahall.com/wp-content/uploads/2026/08/Main-Hall-2-scaled.webp","https://suterahall.com/wp-content/uploads/2026/08/BNI-Sosialiasi-KPP-2025-1024x768.webp","https://suterahall.com/wp-content/uploads/2026/08/CIKAL-Graduation-2025-1-1024x768.webp","https://suterahall.com/wp-content/uploads/2026/08/Main-Hall-1-scaled.webp"],
- src:"https://suterahall.com/rooms/",src2:"https://suterahall.com/venue-seminar-kapasitas-besar-alam-sutera/"},
+ src:"https://suterahall.com/rooms/",src2:"https://suterahall.com/venue-seminar-kapasitas-besar-alam-sutera/",src2Label:"Info kapasitas Cisadane ↗"},
 {no:25,area:"BSD & sekitarnya",name:"Bandar Djakarta Alam Sutera",room:"Restoran seafood · area indoor (AC) + taman",cap:1500,capTxt:"seat untuk seluruh restoran (resmi) · kapasitas ruang indoor tidak disebutkan",
  addr:"Flavor Bliss, Jl. Alam Sutera Boulevard Kav. 6 No. 3, Serpong, Tangerang",
  contact:"(021) 5082 1990 · WA +62 851 0126 6690 · layanan.bdalsut@bandar-djakarta.com",
@@ -265,10 +267,11 @@ const V=[
  price:"Paket resmi (wedding/ulang tahun, 50 porsi, termasuk sound): Parahyangan Rp 20 jt++ (+Rp 175rb/porsi tambahan) s/d Siliwangi Rp 30 jt++ (+Rp 250rb/porsi). Hitungan kasar 500 pax: ±Rp 99–143 jt++. Tidak ada paket seminar.",
  note:"Suasana paling cantik (danau & saung), cocok untuk gathering / makan bersama, kurang cocok untuk seminar 500 kursi dalam satu ruang. Pemakaian venue maks. 3 jam (FAQ resmi). Cabang BSD sudah tutup.",
  imgs:["https://www.talagasampireun.com/wp-content/uploads/2021/05/Dermaga.jpeg","https://www.talagasampireun.com/wp-content/uploads/2021/05/Sangkuriang-scaled.jpg","https://www.talagasampireun.com/wp-content/uploads/2021/05/Pasundan.png","https://www.talagasampireun.com/wp-content/uploads/2021/05/Saung-Single-scaled.jpg"],
- src:"https://www.talagasampireun.com/outlets/",src2:"https://www.talagasampireun.com/faq/"}
+ src:"https://www.talagasampireun.com/outlets/",src2:"https://www.talagasampireun.com/faq/",src2Label:"FAQ (aturan venue) ↗"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 let filt="all",sort="no";
+function mapsUrl(v){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(v.maps||(v.name+", "+v.addr.split(" · ")[0]));}
 function render(){
   let list=V.filter(v=>filt==="all"||v.area===filt);
   if(sort==="capa")list=[...list].sort((a,b)=>a.cap-b.cap);
@@ -288,7 +291,8 @@ function render(){
       <div class="price ${v.price?"ok":"ask"}">${v.price?"<b>Harga:</b> "+esc(v.price):"Harga: minta penawaran ke sales"}</div>
       ${v.note?`<div class="note">${esc(v.note)}</div>`:""}
       ${v.imgNote?`<div style="font-size:12px;color:var(--mut)">${esc(v.imgNote)}</div>`:""}
-      <div class="links"><a href="${esc(v.src)}" target="_blank" rel="noopener">Sumber resmi ↗</a>${v.src2?`<a href="${esc(v.src2)}" target="_blank" rel="noopener">Paket harga ↗</a>`:""}${v.src3?`<a href="${esc(v.src3)}" target="_blank" rel="noopener">${esc(v.src3Label)}</a>`:""}</div>
+      <a class="maps" href="${esc(mapsUrl(v))}" target="_blank" rel="noopener">📍 Buka di Google Maps</a>
+      <div class="links"><a href="${esc(v.src)}" target="_blank" rel="noopener">Sumber resmi ↗</a>${v.src2?`<a href="${esc(v.src2)}" target="_blank" rel="noopener">${esc(v.src2Label||"Paket harga ↗")}</a>`:""}${v.src3?`<a href="${esc(v.src3)}" target="_blank" rel="noopener">${esc(v.src3Label)}</a>`:""}</div>
     </div>
   </article>`).join("");
 }
