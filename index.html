@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Opsi Venue 500 Pax Theatre · Jakarta Barat, Pusat & BSD</title>
+<title>Opsi Venue 500 Pax Theatre · Jakarta Barat, Pusat, Selatan & BSD</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -61,13 +61,14 @@ footer ul{margin:8px 0 0 18px}
 <body>
 <header><div class="wrap">
   <h1>Opsi Venue 500 Pax · Theatre Seating</h1>
-  <p>Jakarta Barat, Jakarta Pusat & BSD · data dicek 8–9 Desember 2026</p>
+  <p>Jakarta Barat, Jakarta Pusat, BSD & Jakarta Selatan · data dicek 8–9 Desember 2026</p>
   <div class="stats">
-    <div class="stat"><b>21</b><span>venue</span></div>
+    <div class="stat"><b>23</b><span>venue</span></div>
     <div class="stat"><b>6</b><span>Jakarta Barat</span></div>
     <div class="stat"><b>6</b><span>Jakarta Pusat</span></div>
     <div class="stat"><b>9</b><span>BSD & sekitarnya</span></div>
-    <div class="stat"><b>5</b><span>dengan harga resmi</span></div>
+    <div class="stat"><b>2</b><span>Jakarta Selatan</span></div>
+    <div class="stat"><b>6</b><span>dengan harga resmi</span></div>
   </div>
 </div></header>
 
@@ -76,6 +77,7 @@ footer ul{margin:8px 0 0 18px}
   <button data-f="Jakarta Barat" aria-pressed="false">Jakarta Barat</button>
   <button data-f="Jakarta Pusat" aria-pressed="false">Jakarta Pusat</button>
   <button data-f="BSD &amp; sekitarnya" aria-pressed="false">BSD & sekitarnya</button>
+  <button data-f="Jakarta Selatan" aria-pressed="false">Jakarta Selatan</button>
   <span class="sp"></span>
   <select id="sort" aria-label="Urutkan">
     <option value="no">Urutan default</option>
@@ -229,7 +231,20 @@ const V=[
  contact:"+62 21 2967 9999 · reservation@novoteltangerang.com",
  price:null,note:"±20–25 menit dari BSD. Ruangan jauh lebih besar dari 500 pax, bisa ditanyakan opsi dibagi.",
  imgs:["https://www.novoteltangerang.com/wp-content/uploads/sites/55/2023/12/Slide-01-grand-ballroom-1366x768.jpg","https://www.novoteltangerang.com/wp-content/uploads/sites/55/2023/12/Slide-03-grand-ballroom-1366x768.jpg","https://www.novoteltangerang.com/wp-content/uploads/sites/55/2023/12/Slide-03-venue-1.jpg","https://www.novoteltangerang.com/wp-content/uploads/sites/55/2023/12/Slide-05-venue-1.jpg"],
- src:"https://www.novoteltangerang.com/event-meetings/"}
+ src:"https://www.novoteltangerang.com/event-meetings/"},
+{no:22,area:"Jakarta Selatan",name:"The Ballroom at Pondok Indah Golf",room:"The Ballroom (dibangun 2015)",cap:1200,capTxt:"tamu maks. (Bridestory) · angka theatre tidak dipublikasikan",
+ addr:"Jl. Metro Pondok Indah, Jakarta Selatan 12310 · ±30–40 menit dari BSD via JORR (perkiraan)",
+ contact:"Kontak resmi belum ditemukan (tanya via Bridestory / Pondok Indah Golf)",
+ price:"Paket wedding 2026 'Augusta' 500 pax: Rp 308 jt NET (±Rp 616rb/orang all-in: buffet + food stall, free-flow drinks, LED 4×3 m, panggung, sound basic 3 mic, listrik 10.000 W). Pricelist sebelumnya: min. spend 2025 Rp 278 jt NET / 500 pax.",
+ note:"Pilihan paling 'harga oke, venue bagus': ballroom modern dengan chandelier kristal dan harga NET yang jelas. Itu paket wedding; untuk acara theatre/seminar minta penawaran terpisah.",
+ imgs:["https://alexandra.bridestory.com/image/upload/assets/img_4829-TtejAeXuI.jpg","https://alexandra.bridestory.com/image/upload/assets/img_4247-csGwVunnN.jpg","https://alexandra.bridestory.com/image/upload/assets/img_4805-WnZ2moYGM.jpg"],
+ src:"https://www.bridestory.com/id/the-ballroom-at-pondok-indah-golf"},
+{no:23,area:"Jakarta Selatan",name:"InterContinental Jakarta Pondok Indah",room:"Grand Ballroom · 1.716 m²",cap:1728,capTxt:"theatre (situs resmi)",
+ addr:"Jl. Metro Pondok Indah Kav. IV TA, Jakarta Selatan 12310 · ±30–40 menit dari BSD (perkiraan)",
+ contact:"+62 21 3950 7355 · reservation.icjakarta@ihg.com",
+ price:null,note:"Opsi premium (bintang 5), ballroom paling mewah di area ini. Jauh lebih besar dari 500 pax: tanyakan opsi ballroom disekat.",
+ imgs:["https://storage.guirez.com/ic-jakartapondokindah/grand-ballroom-1.webp","https://hirespace.com/images/spaces/214010/2b5c9c2f-eac6-4a72-ac77-4fc99ea7a949.jpeg?q=75&w=1200","https://hirespace.com/images/spaces/214010/5a64b4e4-bfa9-4442-aeb5-c097fd3b844a.jpeg?q=60&w=640"],
+ src:"https://www.jakartapondokindah.intercontinental.com/meeting-event",src3:"https://hirespace.com/Spaces/Jakarta/214010/InterContinental-Jakarta-Pondok-Indah/Grand-Ballroom/Events",src3Label:"Foto lain (Hire Space) ↗"}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 let filt="all",sort="no";
